@@ -1,0 +1,28 @@
+# Chinaleto
+
+> Онлайн-школа китайского языка, магазин тайваньского чая и проекты о жизни и путешествиях по Тайваню (Кирилл Николаев, @chinaleto).
+
+## Основные разделы
+- [Главная](https://chinaleto.ru/): навигация по школе, чаю и путешествиям.
+- [Курсы китайского языка](https://chinaleto.ru/courses/): каталог программ.
+- [Азбука китайского](https://chinaleto.ru/courses/azbuka-kitayskogo/): курс с нуля, 12 недель, старт в начале февраля 2027, стоимость тарифов 15 000 – 75 000 ₽.
+- [Азбука китайской грамматики (HSK 1–3)](https://chinaleto.ru/courses/grammatika-hsk-1-3/): практическая грамматика для жизни и поездок, 11 прикладных модулей.
+- [Индивидуальные занятия](https://chinaleto.ru/courses/individualnye-zanyatiya/): формат 1-на-1.
+- [Китайский для путешествий](https://chinaleto.ru/courses/kitayskiy-dlya-puteshestviy/): подготовка к поездкам.
+- [Тайваньский чай](https://chinaleto.ru/tea/): каталог улунов и тайваньского чая с оформлением заказа.
+
+## Дополнительно
+- [Бесплатные материалы](https://chinaleto.ru/free/)
+- [О проекте](https://chinaleto.ru/about/)
+- [Преподаватели](https://chinaleto.ru/teachers/)
+- [Отзывы учеников](https://chinaleto.ru/reviews/)
+- [Видео](https://chinaleto.ru/videos/)
+- [Блог](https://chinaleto.ru/blog/)
+- [Частые вопросы (FAQ)](https://chinaleto.ru/faq/)
+- [Контакты](https://chinaleto.ru/contacts/)
+
+## Контакты
+- Telegram: https://t.me/chinaleto
+- Поддержка: https://t.me/chinaleto_pr
+- Email: curable-sparkle-8m@icloud.com
+- Владелец: самозанятый Николаев Кирилл Сергеевич
