@@ -50,7 +50,7 @@ function discountRate(product, qty) {
   return 0;
 }
 
-export async function onRequestPost(context) {
+async function handleOrderPost(context) {
   const { request, env } = context;
 
   try {
@@ -234,3 +234,17 @@ export async function onRequestPost(context) {
     return jsonRes({ ok: false, error: "Internal server error" }, 500);
   }
 }
+
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/order") {
+      if (request.method === "POST") {
+        return handleOrderPost({ request, env, ctx });
+      }
+      return jsonRes({ ok: false, error: "Method not allowed" }, 405);
+    }
+    return env.ASSETS.fetch(request);
+  },
+};
