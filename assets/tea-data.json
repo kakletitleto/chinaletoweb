@@ -1,0 +1,255 @@
+{
+  "currency": "₽",
+  "free_shipping_threshold": 10000,
+  "telegram_fallback": "https://t.me/chinaleto_pr",
+  "promo_codes": [],
+  "categories": [
+    "Все",
+    "Тайваньские улуны",
+    "Красный чай",
+    "Зеленый чай",
+    "Японский чай",
+    "Пуэр"
+  ],
+  "products": [
+    {
+      "id": "sijichun-100g",
+      "name": "Сы Цзи Чунь — Сирень и Жасмин",
+      "weight": "100 г",
+      "categories": [
+        "Тайваньские улуны"
+      ],
+      "price": 900,
+      "old_price": 1200,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Сы Цзи Чунь («Весна четырёх сезонов»). Яркий цветочный аромат сирени, жасмина и гардении, мягкий маслянистый вкус без горечи.",
+      "images": [
+        "/assets/tea/sijichun-100g-1.webp",
+        "/assets/tea/sijichun-100g-2.webp"
+      ],
+      "image": "/assets/tea/sijichun-100g-1.webp",
+      "mode": "weight",
+      "step_g": 100,
+      "unit_label": "пачка 100 г",
+      "volume_discount": true
+    },
+    {
+      "id": "lishan-150g",
+      "name": "Лишань Улун — Сливки и Груша",
+      "weight": "150 г",
+      "categories": [
+        "Тайваньские улуны"
+      ],
+      "price": 3500,
+      "old_price": 4000,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Высокогорный тайваньский улун (Лишань, Грушевая гора, до 2650 м). Аромат орхидеи и свежей зелени, плотный сливочный вкус с оттенками спелой груши, персика и цветов.",
+      "images": [
+        "/assets/tea/lishan-150g-1.webp",
+        "/assets/tea/lishan-150g-2.webp"
+      ],
+      "image": "/assets/tea/lishan-150g-1.webp",
+      "mode": "weight",
+      "step_g": 150,
+      "unit_label": "пачка 150 г",
+      "volume_discount": true
+    },
+    {
+      "id": "dongding-150g",
+      "name": "Дундин Улун — Орехи и Карамель",
+      "weight": "150 г",
+      "categories": [
+        "Тайваньские улуны"
+      ],
+      "price": 5000,
+      "old_price": 6000,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Традиционный тайваньский улун глубокой угольной обжарки (Дундин, Морозный Пик). Плотный согревающий вкус с нотами меда, фруктов и корочки черного хлеба.",
+      "images": [
+        "/assets/tea/dongding-150g-1.webp",
+        "/assets/tea/dongding-150g-2.webp",
+        "/assets/tea/dongding-150g-3.webp",
+        "/assets/tea/dongding-150g-4.webp"
+      ],
+      "image": "/assets/tea/dongding-150g-1.webp",
+      "mode": "weight",
+      "step_g": 150,
+      "unit_label": "пачка 150 г",
+      "volume_discount": true
+    },
+    {
+      "id": "milk-oolong-150g",
+      "name": "Молочный Улун — Сливки и Карамель",
+      "weight": "150 г (Большая пачка)",
+      "categories": [
+        "Тайваньские улуны"
+      ],
+      "price": 2900,
+      "old_price": 3500,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Натуральный тайваньский молочный улун Найсян Цзинь Сюань (Золотой Цветок) без ароматизаторов. Деликатная молочно-карамельная нота с оттенками цветов и фруктов.",
+      "images": [
+        "/assets/tea/milk-oolong-150g-1.webp",
+        "/assets/tea/milk-oolong-150g-2.webp",
+        "/assets/tea/milk-oolong-150g-3.webp",
+        "/assets/tea/milk-oolong-150g-4.webp"
+      ],
+      "image": "/assets/tea/milk-oolong-150g-1.webp",
+      "mode": "weight",
+      "step_g": 150,
+      "unit_label": "пачка 150 г",
+      "volume_discount": true
+    },
+    {
+      "id": "ruby-18-75g",
+      "name": "Рубиновый №18 (Хун Юй): Липа и Ржаной Хлеб",
+      "weight": "75 г",
+      "categories": [
+        "Красный чай"
+      ],
+      "price": 1950,
+      "old_price": 2400,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Гибрид дикого тайваньского чая и бирманской ассамики с Озера Солнца и Луны. Аромат цветущей липы, теплого меда и черного ржаного хлеба, плотный сладкий вкус.",
+      "images": [
+        "/assets/tea/ruby-18-75g-1.webp",
+        "/assets/tea/ruby-18-75g-2.webp",
+        "/assets/tea/ruby-18-75g-3.webp",
+        "/assets/tea/ruby-18-75g-4.webp"
+      ],
+      "image": "/assets/tea/ruby-18-75g-1.webp",
+      "mode": "weight",
+      "step_g": 75,
+      "unit_label": "пачка 75 г",
+      "volume_discount": true
+    },
+    {
+      "id": "shanlinxi-red-75g",
+      "name": "Красный Шань Линь Си — Мёд и Еловый Лес",
+      "weight": "75 г",
+      "categories": [
+        "Красный чай"
+      ],
+      "price": 2000,
+      "old_price": 2500,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Высокогорный красный чай Shan Lin Xi Hong Cha без горечи и терпкости. Мягкий «бархатный» вкус с нотами темного шоколада, хлебной корочки и фруктово-цветочным шлейфом.",
+      "images": [
+        "/assets/tea/shanlinxi-red-75g-1.webp",
+        "/assets/tea/shanlinxi-red-75g-2.webp"
+      ],
+      "image": "/assets/tea/shanlinxi-red-75g-1.webp",
+      "mode": "weight",
+      "step_g": 75,
+      "unit_label": "пачка 75 г",
+      "volume_discount": true
+    },
+    {
+      "id": "gyokuro-100g",
+      "name": "Гёкуро — Изумруд и Умами",
+      "weight": "100 г",
+      "categories": [
+        "Зеленый чай",
+        "Японский чай"
+      ],
+      "price": 2900,
+      "old_price": 3500,
+      "in_stock": true,
+      "badge": "−5% от 2 шт • −10% от 3 шт",
+      "description": "Японский «теневой» зеленый чай (Jade Dew). Изумрудный настой, аромат свежести и морского бриза, насыщенный сладковатый вкус умами без горечи.",
+      "images": [
+        "/assets/tea/gyokuro-100g-1.webp",
+        "/assets/tea/gyokuro-100g-2.webp",
+        "/assets/tea/gyokuro-100g-3.webp",
+        "/assets/tea/gyokuro-100g-4.webp",
+        "/assets/tea/gyokuro-100g-5.webp"
+      ],
+      "image": "/assets/tea/gyokuro-100g-1.webp",
+      "mode": "weight",
+      "step_g": 100,
+      "unit_label": "пачка 100 г",
+      "volume_discount": true
+    },
+    {
+      "id": "tea-travel-set-50g",
+      "name": "Сет «Чайное Путешествие» — 5 Избранных Вкусов",
+      "weight": "50 г (5 × 10 г)",
+      "categories": [
+        "Тайваньские улуны",
+        "Красный чай",
+        "Зеленый чай"
+      ],
+      "price": 1650,
+      "old_price": 2000,
+      "in_stock": true,
+      "badge": "Дегустационный набор",
+      "description": "Набор в крафтовых пакетиках: Лишань, Алишань, Сы Цзи Чунь, Красный из Шань Линь Си и японский Гёкуро.",
+      "images": [
+        "/assets/tea/tea-travel-set-50g-1.webp",
+        "/assets/tea/tea-travel-set-50g-2.webp",
+        "/assets/tea/tea-travel-set-50g-3.webp",
+        "/assets/tea/tea-travel-set-50g-4.webp",
+        "/assets/tea/tea-travel-set-50g-5.webp",
+        "/assets/tea/tea-travel-set-50g-6.webp"
+      ],
+      "image": "/assets/tea/tea-travel-set-50g-1.webp",
+      "mode": "pack",
+      "step_g": 50,
+      "unit_label": "набор 5×10 г",
+      "volume_discount": false
+    },
+    {
+      "id": "shu-2006-mini-360g",
+      "name": "Шу Пуэр 2006 (Мини Точа) — Энергия в кармане",
+      "weight": "360 г (~60 порций)",
+      "categories": [
+        "Пуэр"
+      ],
+      "price": 4000,
+      "old_price": 4500,
+      "in_stock": true,
+      "badge": "2006 г.",
+      "description": "Выдержанный Шу Пуэр 2006 года сухого тайваньского хранения. Благородный древесный аромат, глубокий мягкий вкус с нотами коры и орехов без землистости.",
+      "images": [
+        "/assets/tea/shu-2006-mini-360g-1.webp",
+        "/assets/tea/shu-2006-mini-360g-2.webp",
+        "/assets/tea/shu-2006-mini-360g-3.webp"
+      ],
+      "image": "/assets/tea/shu-2006-mini-360g-1.webp",
+      "mode": "pack",
+      "step_g": 360,
+      "unit_label": "банка 360 г",
+      "volume_discount": false
+    },
+    {
+      "id": "shu-daily-300g",
+      "name": "Шу Пуэр (То Ча) — Ежедневная Энергия",
+      "weight": "300 г (50–60 порций)",
+      "categories": [
+        "Пуэр"
+      ],
+      "price": 2000,
+      "old_price": 2500,
+      "in_stock": true,
+      "badge": "",
+      "description": "Шу пуэр в формате то ча для ежедневного чаепития. Плотный древесно-ореховый вкус, темный настой без «рыбных» и сырых оттенков.",
+      "images": [
+        "/assets/tea/shu-daily-300g-1.webp",
+        "/assets/tea/shu-daily-300g-2.webp",
+        "/assets/tea/shu-daily-300g-3.webp",
+        "/assets/tea/shu-daily-300g-4.webp"
+      ],
+      "image": "/assets/tea/shu-daily-300g-1.webp",
+      "mode": "pack",
+      "step_g": 300,
+      "unit_label": "пачка 300 г",
+      "volume_discount": false
+    }
+  ]
+}
