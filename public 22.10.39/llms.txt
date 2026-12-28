@@ -1,0 +1,23 @@
+# Chinaleto
+
+> Онлайн-школа китайского языка, магазин тайваньского чая и сопровождение/путеводитель по Тайваню (Кирилл Николаев, @chinaleto).
+
+## Основные разделы
+- [Главная](https://chinaleto.ru/)
+- [Курсы китайского языка](https://chinaleto.ru/courses/)
+- [Азбука китайского](https://chinaleto.ru/courses/azbuka-kitayskogo/)
+- [Азбука китайской грамматики (HSK 1–3)](https://chinaleto.ru/courses/grammatika-hsk-1-3/)
+- [Индивидуальные занятия](https://chinaleto.ru/courses/individualnye-zanyatiya/)
+- [Тайваньский чай](https://chinaleto.ru/tea/)
+- [Путешествия по Тайваню](https://chinaleto.ru/travel/)
+- [О проекте](https://chinaleto.ru/about/)
+- [Преподаватели](https://chinaleto.ru/teachers/)
+- [Отзывы учеников](https://chinaleto.ru/reviews/)
+- [Блог](https://chinaleto.ru/blog/)
+- [Бесплатные материалы](https://chinaleto.ru/free/)
+- [Контакты](https://chinaleto.ru/contacts/)
+
+## Контакты
+- Telegram: https://t.me/chinaleto
+- Поддержка и сопровождение: https://t.me/chinaleto_pr
+- Email: curable-sparkle-8m@icloud.com
