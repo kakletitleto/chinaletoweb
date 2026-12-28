@@ -152,12 +152,14 @@
     drawerStep = step || "cart";
     renderDrawer();
     document.getElementById("mc-drawer").classList.add("is-open");
+    const _cb = document.getElementById("mc-drawer-close"); if (_cb) setTimeout(() => _cb.focus(), 60);
     document.getElementById("mc-drawer-backdrop").classList.add("is-open");
     document.body.style.overflow = "hidden";
   }
   function closeDrawer() {
     document.getElementById("mc-drawer").classList.remove("is-open");
     document.getElementById("mc-drawer-backdrop").classList.remove("is-open");
+    const _fab = document.getElementById("mc-fab-cart"); if (_fab) _fab.focus();
     document.body.style.overflow = "";
   }
 
@@ -206,6 +208,13 @@
       dots.forEach((d, i) => d.addEventListener("click", (e) => { e.stopPropagation(); goTo(i); }));
       track.addEventListener("scroll", () => requestAnimationFrame(sync), { passive: true });
     });
+  }
+
+  function announce(msg) {
+    const el = document.getElementById("mc-sr-live");
+    if (!el) return;
+    el.textContent = "";
+    setTimeout(() => { el.textContent = msg; }, 30);
   }
 
   function renderFilters() {
@@ -424,7 +433,7 @@
         `).join("")}
       </div>
       <div class="tea-promo-input-row" style="margin-top:16px;">
-        <input id="mc-promo-input" type="text" placeholder="Промокод (если есть)" value="${escapeHtml(activePromoCode)}" />
+        <input id="mc-promo-input" type="text" aria-label="Промокод" placeholder="Промокод (если есть)" value="${escapeHtml(activePromoCode)}" />
         <button id="mc-promo-btn" type="button">OK</button>
       </div>
       ${t.promoNote ? `<div class="tea-promo-applied">✓ ${escapeHtml(t.promoNote)}</div>` : ""}
@@ -477,7 +486,9 @@
     if (!formData.name || !formData.contact) {
       msgEl.className = "tea-order-msg";
       msgEl.style.display = "block";
+      msgEl.setAttribute("role", "alert");
       msgEl.textContent = "Укажите имя и Telegram или телефон, чтобы мы могли связаться.";
+      announce(msgEl.textContent);
       return;
     }
 
@@ -496,7 +507,9 @@
 
       msgEl.className = "tea-order-msg is-ok";
       msgEl.style.display = "block";
+      msgEl.setAttribute("role", "status");
       msgEl.textContent = `Заказ ${data.orderId || ""} отправлен! Скоро свяжусь с вами в Telegram.`;
+      announce(msgEl.textContent);
       cart = {};
       saveCart();
       renderProducts();
@@ -506,7 +519,7 @@
       msgEl.className = "tea-order-msg";
       msgEl.style.display = "block";
       msgEl.innerHTML =
-        `<strong>Тестовый режим:</strong> на Cloudflare Pages заявка улетит прямо в ваш Telegram-канал.\n` +
+        `<strong>Не удалось отправить заказ прямо сейчас.</strong>\n` +
         `Скопируйте текст и отправьте в <a href="${safeUrl(config.telegram_fallback)}" target="_blank" rel="noopener noreferrer">@chinaleto_pr</a>:\n\n` +
         escapeHtml(orderText);
     } finally {
