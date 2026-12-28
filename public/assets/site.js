@@ -119,9 +119,9 @@
         label: 'Смотреть тарифы HSK 1–3'
       },
       travel: {
-        text: 'Начните бесплатно с Telegram-бота @chinaletostart_bot и практического видео о Тайване 2026.',
-        href: '/travel/',
-        label: 'Перейти к разделу путешествий'
+        text: 'Начните бесплатно с Telegram-бота @chinaletostart_bot — там собраны нужные фразы для поездок.',
+        href: 'https://t.me/chinaletostart_bot',
+        label: 'Запустить @chinaletostart_bot'
       }
     };
     finderBtns.forEach(function (btn) {
