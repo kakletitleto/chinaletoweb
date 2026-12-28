@@ -120,8 +120,8 @@
       },
       travel: {
         text: 'Начните бесплатно с Telegram-бота @chinaletostart_bot и практического видео о Тайване 2026.',
-        href: '/courses/kitayskiy-dlya-puteshestviy/',
-        label: 'Перейти к материалам для поездок'
+        href: '/travel/',
+        label: 'Перейти к разделу путешествий'
       }
     };
     finderBtns.forEach(function (btn) {

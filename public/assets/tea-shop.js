@@ -225,6 +225,8 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "mc-filter-btn" + (cat === activeCategory ? " is-active" : "");
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("aria-selected", cat === activeCategory ? "true" : "false");
       btn.textContent = cat;
       btn.addEventListener("click", () => {
         activeCategory = cat;
