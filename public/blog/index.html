@@ -20,14 +20,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/styles.css?v=70" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://chinaleto.ru/"},
-    {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://chinaleto.ru/blog/"}
+    {"@type":"ListItem","position":1,"name":"Главная","item":"https://chinaleto.ru/"},
+    {"@type":"ListItem","position":2,"name":"Блог","item":"https://chinaleto.ru/blog/"}
   ]
 }
   </script>
@@ -39,237 +39,183 @@
     <div class="container"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> <span aria-hidden="true">/</span> <span>Блог</span></nav></div>
     <section class="page-hero">
       <div class="container">
-        <div class="kicker">Заметки Кирилла &bull; 18 статей</div>
+        <div class="kicker">Заметки из Telegram &bull; 18 статей</div>
         <h1 class="page-title">Блог о китайском языке</h1>
-        <p class="page-lead">Честные посты из моего Telegram про тоны, иероглифы, практику с носителями, тайваньский чай и путешествия по Китаю.</p>
-        <div class="cl-blog-filters" role="tablist" aria-label="Фильтр статей по темам">
-          <button type="button" class="cl-blog-pill is-active" data-blog-filter="all" role="tab" aria-selected="true">Все (18)</button>
-          <button type="button" class="cl-blog-pill" data-blog-filter="language" role="tab" aria-selected="false">Китайский язык (6)</button>
-          <button type="button" class="cl-blog-pill" data-blog-filter="motivation" role="tab" aria-selected="false">Мотивация и учёба (8)</button>
-          <button type="button" class="cl-blog-pill" data-blog-filter="taiwan" role="tab" aria-selected="false">Тайвань и чай (3)</button>
-          <button type="button" class="cl-blog-pill" data-blog-filter="travel" role="tab" aria-selected="false">Путешествия (1)</button>
+        <p class="page-lead">Честные посты про тоны, иероглифы, практику с носителями, тайваньский чай и путешествия по Китаю.</p>
+        <div class="ed-blog-filters" role="tablist" aria-label="Фильтр статей">
+          <button type="button" class="ed-filter-pill is-active" data-blog-filter="all" role="tab" aria-selected="true">Все (18)</button>
+          <button type="button" class="ed-filter-pill" data-blog-filter="language" role="tab" aria-selected="false">Китайский язык (6)</button>
+          <button type="button" class="ed-filter-pill" data-blog-filter="motivation" role="tab" aria-selected="false">Мотивация и учёба (8)</button>
+          <button type="button" class="ed-filter-pill" data-blog-filter="taiwan" role="tab" aria-selected="false">Тайвань и чай (3)</button>
+          <button type="button" class="ed-filter-pill" data-blog-filter="travel" role="tab" aria-selected="false">Путешествия (1)</button>
         </div>
       </div>
     </section>
 
-    <section class="section ap-cn-bg-huiwen" style="overflow:hidden;">
+    <section class="section" style="background:#FAF9F6;">
       <div class="container">
-        <div class="cl-blog-grid" id="cl-blog-grid">
-        <a href="/blog/cena-socialnoy-aktivacii/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="motivation" style="--card-accent:#8B5CF6;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/ak1-collage-beijing.webp" alt="Общение и культура в Китае" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <div class="ed-blog-grid">
+        <a href="/blog/cena-socialnoy-aktivacii/" class="ed-blog-card slide-card from-left" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">16 сентября 2026 &bull; 3 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">16 сентября 2026 &bull; 3 мин чтения</div>
-            <h2 class="cl-blog-title">Цена социальной активации 🧠</h2>
-            <p class="cl-blog-desc">Про китайское понятие 社牛 (shèniú), лёгкость в общении и то, как преодолевать барьер.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Цена социальной активации 🧠</h2>
+          <p class="ed-blog-desc">Про китайское понятие 社牛 (shèniú), лёгкость в общении и то, как преодолевать барьер.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/polza-izucheniya-kitayskogo/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="motivation" style="--card-accent:#F59E0B;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/promo-calligraphy.webp" alt="Польза изучения китайского языка и каллиграфии" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/polza-izucheniya-kitayskogo/" class="ed-blog-card slide-card from-right" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">12 сентября 2026 &bull; 3 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">12 сентября 2026 &bull; 3 мин чтения</div>
-            <h2 class="cl-blog-title">🇨🇳 Какая есть польза от изучения китайского языка?</h2>
-            <p class="cl-blog-desc">Иероглифы как LEGO, музыкальный мир тонов и погружение в древнейшую культуру через практику.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">🇨🇳 Какая есть польза от изучения китайского языка?</h2>
+          <p class="ed-blog-desc">Иероглифы как LEGO, музыкальный мир тонов и погружение в древнейшую культуру через практику.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/zachem-uchit-v-gruppe/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="motivation" style="--card-accent:#F97316;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/ak1-collage-friends.webp" alt="Учёба в группе единомышленников" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/zachem-uchit-v-gruppe/" class="ed-blog-card slide-card from-left" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">12 сентября 2026 &bull; 1 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">12 сентября 2026 &bull; 1 мин чтения</div>
-            <h2 class="cl-blog-title">Зачем учить китайский в группе, а не в одиночку</h2>
-            <p class="cl-blog-desc">О силе окружения, библиотеках, азарте и том, почему вместе доходить до цели проще.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Зачем учить китайский в группе, а не в одиночку</h2>
+          <p class="ed-blog-desc">О силе окружения, библиотеках, азарте и том, почему вместе доходить до цели проще.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/pochemu-kitayskiy-nikak-ne-uchitsya/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="language" style="--card-accent:#E63946;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/art-brush-circle.webp" alt="Иероглифы и живое изучение китайского" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/pochemu-kitayskiy-nikak-ne-uchitsya/" class="ed-blog-card slide-card from-right" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">10 сентября 2026 &bull; 1 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">10 сентября 2026 &bull; 1 мин чтения</div>
-            <h2 class="cl-blog-title">🔥 ПОЧЕМУ КИТАЙСКИЙ НИКАК НЕ УЧИТСЯ? 😱</h2>
-            <p class="cl-blog-desc">Почему скучные тексты и зубрёжка отбивают желание учить язык — и что реально работает.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">🔥 ПОЧЕМУ КИТАЙСКИЙ НИКАК НЕ УЧИТСЯ? 😱</h2>
+          <p class="ed-blog-desc">Почему скучные тексты и зубрёжка отбивают желание учить язык — и что реально работает.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/dva-goda-bez-reklamy/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="taiwan" style="--card-accent:#10B981;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/taipei-101.webp" alt="Тайбэй и школа Chinaleto" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Тайвань и чай</span>
+        <a href="/blog/dva-goda-bez-reklamy/" class="ed-blog-card slide-card from-left" data-blog-cat="taiwan">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat is-tea">Тайвань и чай</span>
+            <span class="ed-blog-meta">22 августа 2026 &bull; 3 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">22 августа 2026 &bull; 3 мин чтения</div>
-            <h2 class="cl-blog-title">Два года без рекламы: откуда приходят ученики Chinaleto</h2>
-            <p class="cl-blog-desc">Почему я перестал покупать рекламу и как реальные видео с уроков приводят своих людей.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Два года без рекламы: откуда приходят ученики Chinaleto</h2>
+          <p class="ed-blog-desc">Почему я перестал покупать рекламу и как реальные видео с уроков приводят своих людей.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/glavnaya-oshibka-v-puteshestvii-po-kitayu/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="travel" style="--card-accent:#EF4444;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/hero-taipei.webp" alt="Путешествия по Китаю и Тайваню" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Путешествия</span>
+        <a href="/blog/glavnaya-oshibka-v-puteshestvii-po-kitayu/" class="ed-blog-card slide-card from-right" data-blog-cat="travel">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat is-travel">Путешествия</span>
+            <span class="ed-blog-meta">17 августа 2026 &bull; 4 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">17 августа 2026 &bull; 4 мин чтения</div>
-            <h2 class="cl-blog-title">🔥 Главная ошибка, которую я совершил в путешествии по Китаю</h2>
-            <p class="cl-blog-desc">Опыт большой поездки по Китаю: почему надеяться на «как-нибудь само сложится» — плохая идея.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">🔥 Главная ошибка, которую я совершил в путешествии по Китаю</h2>
+          <p class="ed-blog-desc">Опыт большой поездки по Китаю: почему надеяться на «как-нибудь само сложится» — плохая идея.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/mne-otkazalis-prodat-chay/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="taiwan" style="--card-accent:#10B981;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/tea/dongding-150g-1.webp" alt="Тайваньский высокогорный чай улун" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Тайвань и чай</span>
+        <a href="/blog/mne-otkazalis-prodat-chay/" class="ed-blog-card slide-card from-left" data-blog-cat="taiwan">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat is-tea">Тайвань и чай</span>
+            <span class="ed-blog-meta">18 апреля 2026 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">18 апреля 2026 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">🥹 Мне отказались продать чай этого года. И причина меня удивила…</h2>
-            <p class="cl-blog-desc">История из чайной лавки на Тайване: почему хозяева иногда не продают свежий урожай.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">🥹 Мне отказались продать чай этого года. И причина меня удивила…</h2>
+          <p class="ed-blog-desc">История из чайной лавки на Тайване: почему хозяева иногда не продают свежий урожай.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/glavnye-izmeneniya-hsk-3-0-2026/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="language" style="--card-accent:#3B82F6;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/course-hsk.webp" alt="Экзамен HSK 3.0 и китайская грамматика" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/glavnye-izmeneniya-hsk-3-0-2026/" class="ed-blog-card slide-card from-right" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">1 апреля 2026 &bull; 3 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">1 апреля 2026 &bull; 3 мин чтения</div>
-            <h2 class="cl-blog-title">Главные изменения HSK 3.0 на 2026 год</h2>
-            <p class="cl-blog-desc">Разбираем, как устроен обновлённый экзамен HSK 3.0 и к чему готовиться в 2026 году.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Главные изменения HSK 3.0 на 2026 год</h2>
+          <p class="ed-blog-desc">Разбираем, как устроен обновлённый экзамен HSK 3.0 и к чему готовиться в 2026 году.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/skolko-vremeni-chtoby-zagovorit/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="motivation" style="--card-accent:#3B82F6;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/course-azbuka.webp" alt="Путь к разговорному китайскому" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/skolko-vremeni-chtoby-zagovorit/" class="ed-blog-card slide-card from-left" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">10 февраля 2026 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">10 февраля 2026 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Сколько времени нужно, чтобы заговорить по-китайски?</h2>
-            <p class="cl-blog-desc">Честная история о том, сколько времени ушло у меня и как можно ускорить этот путь.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Сколько времени нужно, чтобы заговорить по-китайски?</h2>
+          <p class="ed-blog-desc">Честная история о том, сколько времени ушло у меня и как можно ускорить этот путь.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/pochemu-ne-stydno-ploho-govorit/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="motivation" style="--card-accent:#E63946;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/course-azbuka.webp" alt="Практика живого китайского языка" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/pochemu-ne-stydno-ploho-govorit/" class="ed-blog-card slide-card from-right" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">10 февраля 2026 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">10 февраля 2026 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Почему не стыдно плохо говорить по-китайски</h2>
-            <p class="cl-blog-desc">Почему ошибки и неидеальные тоны на старте — это нормально и полезно для разговорной речи.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Почему не стыдно плохо говорить по-китайски</h2>
+          <p class="ed-blog-desc">Почему ошибки и неидеальные тоны на старте — это нормально и полезно для разговорной речи.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/kitayskiy-esli-vy-rabotaete/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="motivation" style="--card-accent:#14B8A6;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/course-individual.webp" alt="Индивидуальный и гибкий график изучения китайского" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/kitayskiy-esli-vy-rabotaete/" class="ed-blog-card slide-card from-left" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">31 октября 2025 &bull; 1 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">31 октября 2025 &bull; 1 мин чтения</div>
-            <h2 class="cl-blog-title">Как гарантированно автоматизировать китайский, если вы работаете?</h2>
-            <p class="cl-blog-desc">Как выстроить систему практики без выгорания, даже если у вас плотный рабочий график.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Как гарантированно автоматизировать китайский, если вы работаете?</h2>
+          <p class="ed-blog-desc">Как выстроить систему практики без выгорания, даже если у вас плотный рабочий график.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/kitaec-s-diplomom-mgu/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="language" style="--card-accent:#F59E0B;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/alexey.webp" alt="Преподаватель-носитель Алексей" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/kitaec-s-diplomom-mgu/" class="ed-blog-card slide-card from-right" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">29 октября 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">29 октября 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Китаец с дипломом московского вуза 🎓🇨🇳: как носитель снимает страх общения</h2>
-            <p class="cl-blog-desc">Почему на курсе разговорную практику ведёт носитель с магистратурой МГУ и к чему это приводит.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Китаец с дипломом московского вуза 🎓🇨🇳: как носитель снимает страх общения</h2>
+          <p class="ed-blog-desc">Почему на курсе разговорную практику ведёт носитель с магистратурой МГУ и к чему это приводит.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/paradoks-kitayskogo-500-ieroglifov/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="language" style="--card-accent:#14B8A6;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/course-hsk.webp" alt="Парадокс китайского языка и автоматизация речи" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/paradoks-kitayskogo-500-ieroglifov/" class="ed-blog-card slide-card from-left" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">28 октября 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">28 октября 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Парадокс китайского 🇨🇳: вы знаете 500 иероглифов, но не можете заказать кофе</h2>
-            <p class="cl-blog-desc">Почему словарный запас сам по себе не превращается в речь и где возникает «баг».</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Парадокс китайского 🇨🇳: вы знаете 500 иероглифов, но не можете заказать кофе</h2>
+          <p class="ed-blog-desc">Почему словарный запас сам по себе не превращается в речь и где возникает «баг».</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/kak-vklyuchit-motivaciyu/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="motivation" style="--card-accent:#A855F7;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/promo-calligraphy.webp" alt="Каллиграфия и постановка цели в китайском" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/kak-vklyuchit-motivaciyu/" class="ed-blog-card slide-card from-right" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">26 октября 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">26 октября 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Как &quot;включить&quot; мотивацию? Ставим понятную цель</h2>
-            <p class="cl-blog-desc">Что делать, когда первая волна интереса к языку прошла, и как не бросить обучение.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Как «включить» мотивацию? Ставим понятную цель</h2>
+          <p class="ed-blog-desc">Что делать, когда первая волна интереса к языку прошла, и как не бросить обучение.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/prishli-heytery-pro-proiznoshenie/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="motivation" style="--card-accent:#EC4899;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/ak1-collage-date.webp" alt="Живое общение на китайском без страха ошибок" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Обучение и мотивация</span>
+        <a href="/blog/prishli-heytery-pro-proiznoshenie/" class="ed-blog-card slide-card from-left" data-blog-cat="motivation">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Мотивация и учёба</span>
+            <span class="ed-blog-meta">24 сентября 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">24 сентября 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">ПРИШЛИ ХЕЙТЕРЫ 🤬🤬: почему важно показывать свою китайскую речь</h2>
-            <p class="cl-blog-desc">Зачем выкладывать живые видео с уроков и почему идеальный акцент на старте — миф.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">ПРИШЛИ ХЕЙТЕРЫ 🤬🤬: почему важно показывать свою китайскую речь</h2>
+          <p class="ed-blog-desc">Зачем выкладывать живые видео с уроков и почему идеальный акцент на старте — миф.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/chuvstvo-bespomoshchnosti-v-yazyke/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="language" style="--card-accent:#F97316;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/ak1-collage-friends.webp" alt="Общение на китайском с друзьями" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/chuvstvo-bespomoshchnosti-v-yazyke/" class="ed-blog-card slide-card from-right" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">14 сентября 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">14 сентября 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Из-за чего возникает чувство беспомощности в иностранном языке?</h2>
-            <p class="cl-blog-desc">Разбираем перекос между домашними упражнениями и реальной разговорной практикой.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Из-за чего возникает чувство беспомощности в иностранном языке?</h2>
+          <p class="ed-blog-desc">Разбираем перекос между домашними упражнениями и реальной разговорной практикой.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/desyat-let-uchyu-kitayskiy/" class="cl-vivid-card cl-blog-card slide-side from-left" data-blog-cat="taiwan" style="--card-accent:#22C55E;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/kirill-sunglasses.webp" alt="Кирилл Николаев на Тайване" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Тайвань и чай</span>
+        <a href="/blog/desyat-let-uchyu-kitayskiy/" class="ed-blog-card slide-card from-left" data-blog-cat="taiwan">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat is-tea">Тайвань и чай</span>
+            <span class="ed-blog-meta">7 мая 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">7 мая 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">10 лет как я учу китайский 🇨🇳</h2>
-            <p class="cl-blog-desc">Мой путь от первых курсов в Москве по 4 часа в неделю до грантов в Китае и жизни на Тайване.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">10 лет как я учу китайский 🇨🇳</h2>
+          <p class="ed-blog-desc">Мой путь от первых курсов в Москве по 4 часа в неделю до грантов в Китае и жизни на Тайване.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
-        <a href="/blog/kakoy-uchebnik-kitayskogo-posovetovat/" class="cl-vivid-card cl-blog-card slide-side from-right" data-blog-cat="language" style="--card-accent:#0EA5E9;">
-          <div class="cl-blog-thumb">
-            <img src="/assets/ak1-hero-hands.webp" alt="Учёба китайскому через практику" loading="lazy" decoding="async" />
-            <span class="cl-blog-badge">Китайский язык</span>
+        <a href="/blog/kakoy-uchebnik-kitayskogo-posovetovat/" class="ed-blog-card slide-card from-right" data-blog-cat="language">
+          <div class="ed-blog-top">
+            <span class="ed-blog-cat ">Китайский язык</span>
+            <span class="ed-blog-meta">16 января 2025 &bull; 2 мин</span>
           </div>
-          <div class="cl-blog-body">
-            <div class="cl-blog-meta">16 января 2025 &bull; 2 мин чтения</div>
-            <h2 class="cl-blog-title">Какой учебник китайского я могу посоветовать?</h2>
-            <p class="cl-blog-desc">Честный ответ, почему одного учебника мало и как создать языковую среду, не уезжая в Китай.</p>
-            <span class="cl-blog-cta">Читать пост <span aria-hidden="true">→</span></span>
-          </div>
+          <h2 class="ed-blog-title">Какой учебник китайского я могу посоветовать?</h2>
+          <p class="ed-blog-desc">Честный ответ, почему одного учебника мало и как создать языковую среду, не уезжая в Китай.</p>
+          <span class="ed-blog-cta">Читать <span aria-hidden="true">→</span></span>
         </a>
         </div>
       </div>
@@ -317,6 +263,6 @@
   </div>
 
   <button id="scroll-top-btn" class="scroll-top" type="button" aria-label="Наверх">↑</button>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=70"></script>
 </body>
 </html>

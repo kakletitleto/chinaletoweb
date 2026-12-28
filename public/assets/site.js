@@ -320,12 +320,17 @@
   // v35: Real-time finger-draggable Before/After comparison slider
   document.querySelectorAll('[data-ap-compare]').forEach(function (root) {
     var range = root.querySelector('.ap-cmp-range');
+    var beforeLayer = root.querySelector('.ap-cmp-before');
     var afterLayer = root.querySelector('.ap-cmp-after');
     var divider = root.querySelector('.ap-cmp-divider');
     var handle = root.querySelector('.ap-cmp-handle');
     if (!range || !afterLayer || !divider || !handle) return;
     function update(val) {
       var v = Math.max(0, Math.min(100, Number(val)));
+      if (beforeLayer) {
+        beforeLayer.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)';
+        beforeLayer.style.webkitClipPath = 'inset(0 ' + (100 - v) + '% 0 0)';
+      }
       afterLayer.style.clipPath = 'inset(0 0 0 ' + v + '%)';
       afterLayer.style.webkitClipPath = 'inset(0 0 0 ' + v + '%)';
       divider.style.left = v + '%';
@@ -550,16 +555,15 @@
   }
 })();
 
-
-/* === v68: Side-slide scroll reveal & Blog category filters === */
+/* === v69: Safe side-slide scroll reveal & Blog filters === */
 (function () {
-  function initSideSlide() {
-    var els = document.querySelectorAll('.slide-side');
+  function initSafeSideSlide() {
+    var els = document.querySelectorAll('.slide-card');
     if (!els.length) return;
     if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      els.forEach(function (el) { el.classList.add('is-visible'); });
-      return;
+      return; // leave all cards 100% visible
     }
+    var vh = window.innerHeight || document.documentElement.clientHeight || 800;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -567,13 +571,31 @@
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-    els.forEach(function (el) { io.observe(el); });
+    }, { threshold: 0.05, rootMargin: '0px 0px -10px 0px' });
+
+    els.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      // Only arm cards that start strictly BELOW the viewport fold
+      if (rect.top > vh * 0.92) {
+        el.classList.add('js-slide-armed');
+        io.observe(el);
+      }
+    });
+
+    // Safety net: ensure nothing stays hidden after scroll/resize
+    setTimeout(function () {
+      document.querySelectorAll('.slide-card.js-slide-armed:not(.is-visible)').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.top < (window.innerHeight || 800) * 1.1) {
+          el.classList.add('is-visible');
+        }
+      });
+    }, 900);
   }
 
   function initBlogFilters() {
-    var pills = document.querySelectorAll('.cl-blog-pill');
-    var cards = document.querySelectorAll('.cl-blog-card');
+    var pills = document.querySelectorAll('.ed-filter-pill');
+    var cards = document.querySelectorAll('.ed-blog-card');
     if (!pills.length || !cards.length) return;
     pills.forEach(function (pill) {
       pill.addEventListener('click', function () {
@@ -593,9 +615,9 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { initSideSlide(); initBlogFilters(); });
+    document.addEventListener('DOMContentLoaded', function () { initSafeSideSlide(); initBlogFilters(); });
   } else {
-    initSideSlide();
+    initSafeSideSlide();
     initBlogFilters();
   }
 })();
