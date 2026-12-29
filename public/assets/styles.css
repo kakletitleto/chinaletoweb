@@ -5979,3 +5979,43 @@ body.has-sticky-cta .cookie-banner {
     height: 58px;
   }
 }
+
+
+/* === v73: Sea-glass emerald (frosted ocean green glass) for homepage buttons, keywords & Bagua icons === */
+.hub-keywords {
+  color: rgba(138, 226, 196, 0.90) !important;
+  border-top-color: rgba(138, 226, 196, 0.45) !important;
+  text-shadow: 0 2px 14px rgba(10, 46, 36, 0.55);
+}
+
+.hub-big-btn {
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.14s ease !important;
+}
+.hub-big-btn:hover,
+.hub-big-btn:focus-visible {
+  background: rgba(28, 152, 118, 0.62) !important;
+  border-color: rgba(28, 152, 118, 0.74) !important;
+  color: #FFFFFF !important;
+  -webkit-backdrop-filter: blur(10px) saturate(135%);
+  backdrop-filter: blur(10px) saturate(135%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 8px 22px rgba(20, 122, 97, 0.22);
+}
+.hub-big-btn:active {
+  background: rgba(18, 118, 92, 0.78) !important;
+  border-color: rgba(18, 118, 92, 0.88) !important;
+  color: #FFFFFF !important;
+  transform: translateY(1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 4px 12px rgba(15, 102, 81, 0.24);
+}
+
+.social-circle.social-bagua:hover,
+.social-circle.social-bagua:focus-visible {
+  background: transparent;
+  color: rgba(28, 152, 118, 0.86);
+  transform: translateY(-1px);
+}
+.social-circle.social-bagua:active {
+  background: transparent;
+  color: rgba(18, 118, 92, 0.94);
+  transform: translateY(0);
+}
